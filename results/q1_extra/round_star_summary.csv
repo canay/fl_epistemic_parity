@@ -1,0 +1,5 @@
+method,n_units,best_round_mean,best_round_median,best_round_min,best_round_max,frac_at_final_round
+fedavg,90,21.81111111111111,20.5,1,40,0.022222222222222223
+fedlc,30,29.1,33.5,2,40,0.2
+fedprox,90,22.233333333333334,22.5,1,40,0.044444444444444446
+scaffold,60,19.083333333333332,17.0,3,38,0.0

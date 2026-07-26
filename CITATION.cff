@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite the associated article and this repository."
+type: software
+title: "FL Epistemic Parity replication package"
+authors:
+  - family-names: "Canay"
+    given-names: "Ozkan"
+repository-code: "https://github.com/canay/fl_epistemic_parity"
+license: MIT
+abstract: >-
+  Runnable code, fixed processed benchmark arrays, aggregate outputs, and
+  figures for a five-surface audit of federated-learning epistemic parity.

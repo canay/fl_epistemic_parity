@@ -1,0 +1,9 @@
+# Primary-grid reported environment from results/versions.txt.
+numpy==2.2.6
+scipy==1.15.3
+scikit-learn==1.7.2
+matplotlib==3.10.9
+
+# Tabular IO and resource monitoring used by analysis/expansion utilities.
+pandas==2.2.3
+psutil==7.1.3

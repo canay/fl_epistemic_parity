@@ -1,0 +1,22 @@
+{
+  "datasets": [
+    "adult",
+    "bank_marketing",
+    "credit_g"
+  ],
+  "n_conditions": 21,
+  "n_raw_units": 315,
+  "notes": [
+    "FedProx and SCAFFOLD are algorithmic comparators, not proposed methods.",
+    "Partial-participation client/global disagreement uses client models selected at the best validation round.",
+    "Strong alpha=0.05 runs test a harsher skew than the original FedAvg grid."
+  ],
+  "run_completed_at": "2026-06-26T01:17:20+03:00",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ]
+}

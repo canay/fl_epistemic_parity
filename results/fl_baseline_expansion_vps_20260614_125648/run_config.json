@@ -1,0 +1,220 @@
+{
+  "conditions": [
+    {
+      "alpha": null,
+      "condition": "central",
+      "local_epochs": 5,
+      "method": "central",
+      "participation": 1.0,
+      "partition": "pooled",
+      "prox_mu": 0.0
+    },
+    {
+      "alpha": null,
+      "condition": "fedavg_iid_full_E5",
+      "local_epochs": 5,
+      "method": "fedavg",
+      "participation": 1.0,
+      "partition": "iid",
+      "prox_mu": 0.0
+    },
+    {
+      "alpha": 1.0,
+      "condition": "fedavg_a1_full_E5",
+      "local_epochs": 5,
+      "method": "fedavg",
+      "participation": 1.0,
+      "partition": "a1",
+      "prox_mu": 0.0
+    },
+    {
+      "alpha": 0.1,
+      "condition": "fedavg_a0.1_full_E5",
+      "local_epochs": 5,
+      "method": "fedavg",
+      "participation": 1.0,
+      "partition": "a0.1",
+      "prox_mu": 0.0
+    },
+    {
+      "alpha": 0.05,
+      "condition": "fedavg_a0.05_full_E5",
+      "local_epochs": 5,
+      "method": "fedavg",
+      "participation": 1.0,
+      "partition": "a0.05",
+      "prox_mu": 0.0
+    },
+    {
+      "alpha": null,
+      "condition": "fedprox_iid_full_E5",
+      "local_epochs": 5,
+      "method": "fedprox",
+      "participation": 1.0,
+      "partition": "iid",
+      "prox_mu": 0.01
+    },
+    {
+      "alpha": 1.0,
+      "condition": "fedprox_a1_full_E5",
+      "local_epochs": 5,
+      "method": "fedprox",
+      "participation": 1.0,
+      "partition": "a1",
+      "prox_mu": 0.01
+    },
+    {
+      "alpha": 0.1,
+      "condition": "fedprox_a0.1_full_E5",
+      "local_epochs": 5,
+      "method": "fedprox",
+      "participation": 1.0,
+      "partition": "a0.1",
+      "prox_mu": 0.01
+    },
+    {
+      "alpha": 0.05,
+      "condition": "fedprox_a0.05_full_E5",
+      "local_epochs": 5,
+      "method": "fedprox",
+      "participation": 1.0,
+      "partition": "a0.05",
+      "prox_mu": 0.01
+    },
+    {
+      "alpha": null,
+      "condition": "scaffold_iid_full_E5",
+      "local_epochs": 5,
+      "method": "scaffold",
+      "participation": 1.0,
+      "partition": "iid",
+      "prox_mu": 0.0
+    },
+    {
+      "alpha": 1.0,
+      "condition": "scaffold_a1_full_E5",
+      "local_epochs": 5,
+      "method": "scaffold",
+      "participation": 1.0,
+      "partition": "a1",
+      "prox_mu": 0.0
+    },
+    {
+      "alpha": 0.1,
+      "condition": "scaffold_a0.1_full_E5",
+      "local_epochs": 5,
+      "method": "scaffold",
+      "participation": 1.0,
+      "partition": "a0.1",
+      "prox_mu": 0.0
+    },
+    {
+      "alpha": 0.05,
+      "condition": "scaffold_a0.05_full_E5",
+      "local_epochs": 5,
+      "method": "scaffold",
+      "participation": 1.0,
+      "partition": "a0.05",
+      "prox_mu": 0.0
+    },
+    {
+      "alpha": 0.1,
+      "condition": "fedavg_a0.1_pp50_E5",
+      "local_epochs": 5,
+      "method": "fedavg",
+      "participation": 0.5,
+      "partition": "a0.1",
+      "prox_mu": 0.0
+    },
+    {
+      "alpha": 0.05,
+      "condition": "fedavg_a0.05_pp50_E5",
+      "local_epochs": 5,
+      "method": "fedavg",
+      "participation": 0.5,
+      "partition": "a0.05",
+      "prox_mu": 0.0
+    },
+    {
+      "alpha": 0.1,
+      "condition": "fedprox_a0.1_pp50_E5",
+      "local_epochs": 5,
+      "method": "fedprox",
+      "participation": 0.5,
+      "partition": "a0.1",
+      "prox_mu": 0.01
+    },
+    {
+      "alpha": 0.05,
+      "condition": "fedprox_a0.05_pp50_E5",
+      "local_epochs": 5,
+      "method": "fedprox",
+      "participation": 0.5,
+      "partition": "a0.05",
+      "prox_mu": 0.01
+    },
+    {
+      "alpha": 0.1,
+      "condition": "fedlc_a0.1_full_E5",
+      "local_epochs": 5,
+      "method": "fedlc",
+      "participation": 1.0,
+      "partition": "a0.1",
+      "prox_mu": 0.0
+    },
+    {
+      "alpha": 0.05,
+      "condition": "fedlc_a0.05_full_E5",
+      "local_epochs": 5,
+      "method": "fedlc",
+      "participation": 1.0,
+      "partition": "a0.05",
+      "prox_mu": 0.0
+    },
+    {
+      "alpha": 0.1,
+      "condition": "fedcal_a0.1_full_E5",
+      "local_epochs": 5,
+      "method": "fedcal",
+      "participation": 1.0,
+      "partition": "a0.1",
+      "prox_mu": 0.0
+    },
+    {
+      "alpha": 0.05,
+      "condition": "fedcal_a0.05_full_E5",
+      "local_epochs": 5,
+      "method": "fedcal",
+      "participation": 1.0,
+      "partition": "a0.05",
+      "prox_mu": 0.0
+    }
+  ],
+  "data_dir": "data",
+  "datasets": [
+    "adult",
+    "bank_marketing",
+    "credit_g"
+  ],
+  "hyperparameters": {
+    "clients": 10,
+    "fedprox_mu": 0.01,
+    "hidden": 32,
+    "ig_steps": 32,
+    "lr": 0.1,
+    "n_eval": 200,
+    "val_frac": 0.15,
+    "weight_decay": 0.0001
+  },
+  "local_epochs": 5,
+  "out_dir": "results/fl_baseline_expansion_vps_20260614_125648",
+  "rounds": 40,
+  "run_id": "20260626_010704",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ]
+}

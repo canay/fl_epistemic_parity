@@ -1,0 +1,27 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.key
+*token*
+
+# Generated experiment intermediates
+results/raw/
+results/**/raw/
+results/image_extension_cache_*/
+data_cifar/
+
+# Local logs and build artifacts
+*.log
+*.tmp
+*.bak
+
+# Internal academic workflow material must never enter this repository
+MD/
+manuscript/
+experiments/
+q1-audit/
+archive/
+render/
+.orchestrator/

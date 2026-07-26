@@ -1,0 +1,10 @@
+{
+  "max_process_cpu_percent": null,
+  "max_rss_mb": 194.113,
+  "max_system_cpu_percent": null,
+  "max_system_mem_percent": null,
+  "numpy": "2.4.6",
+  "platform": "Linux-6.17.0-1016-oracle-aarch64-with-glibc2.39",
+  "python": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]",
+  "samples": 177
+}
