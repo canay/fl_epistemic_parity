@@ -9,8 +9,8 @@ OUT = ROOT / "checksums.sha256"
 
 # (directory, glob patterns) included in the manifest.
 SCOPE = [
-    (".", ["README.md", "LICENSE", "DATA_LICENSES.md", "PROVENANCE.md",
-           "CITATION.cff", "requirements-lock.txt"]),
+    (".", ["README.md", "LICENSE", "DATA_LICENSES.md", "DATA_REACQUISITION.md",
+           "PROVENANCE.md", "CITATION.cff", "requirements-lock.txt"]),
     ("code", ["*.py", "*.sh"]),
     ("data", ["*.npz", "*.json"]),
     ("figures", ["**/*.png", "**/*.pdf", "**/*.jpeg"]),

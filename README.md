@@ -2,7 +2,7 @@
 
 Replication package for the study:
 
-> Accuracy parity without epistemic parity: confidence, decision, explanation, and client/global instability in tabular federated learning
+> Beyond accuracy parity: a five-surface audit of tabular federated learning under label skew
 
 The package contains the runnable experiment and analysis code, fixed processed
 benchmark arrays, aggregate outputs, and generated figures used to audit five
